@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "packages": [
     {
       "format": "nsis",
-      "filename": "BrowserManager-Setup-2.0.0.exe",
-      "size": 135288090,
-      "sha512": "08955c21ac3a7eddee83e0d66f24d760c1ae3e80046a31b7cfe86571b62e24c1a7809c75089f47944491a69f77b7fabc4fd45d058fda77311313a4834671fb78"
+      "filename": "BrowserManager-Setup-2.0.1.exe",
+      "size": 133594983,
+      "sha512": "450fdcfe7f989b519d5276bb921566543e4e558af855c4d73192122b6e4257746b935e2439e83bdb65f647ae9ad5c33091330b40256686121019f440644904fe"
     },
     {
       "format": "deb",
-      "filename": "browser-manager_2.0.0_amd64.deb",
-      "size": 121456692,
-      "sha512": "a768ac6e3683dc43747e851a44500c1c0410bda2d2a0939414c000e4f962e66bcc7805caf350138da02088778d3f334afb6f3ca1f8ff9b1c5d37d863a4e5a1ad"
+      "filename": "browser-manager_2.0.1_amd64.deb",
+      "size": 120599116,
+      "sha512": "20fd659e30bed12085081f25fba4de7b9ec90681c67a9fdf1b0af0326277f10d4abbcacdaed043b1120bd679986c11fce3743d60f29907db00048d83c0deae3e"
     }
   ]
 }
